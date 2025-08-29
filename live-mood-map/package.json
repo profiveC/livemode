@@ -1,0 +1,8 @@
+{
+  "name": "live-mood-map",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
